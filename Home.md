@@ -4,6 +4,7 @@
 * [Sublime Text Editor](http://www.sublimetext.com)
 
 # Links
+* [Source Code Search Engine](https://publicwww.com/)
 * [craigslist scanner](https://github.com/wick2o/cl)
 * [Zeltser.com](http://zeltser.com)
 
