@@ -7,6 +7,7 @@
 * [Source Code Search Engine](https://publicwww.com/)
 * [craigslist scanner](https://github.com/wick2o/cl)
 * [Zeltser.com](http://zeltser.com)
+* [JS Unpacker](http://matthewfl.com/unPacker.html)
 
 # Chromium
 Useful parameters
